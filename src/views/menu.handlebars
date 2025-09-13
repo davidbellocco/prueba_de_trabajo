@@ -1,0 +1,28 @@
+<link rel="stylesheet" href="/css/style.css">
+
+<div class="div_one">
+  <form id="form_cliente">
+    <input type="text" name="nombre" placeholder="Nombre">
+    <input type="text" name="apellido" placeholder="Apellido">
+    <input type="text" name="cedula" placeholder="Cédula del cliente">
+
+    <div class="tooltip">
+      <input type="text" name="tipo" placeholder="Tipo de cliente">
+      <span class="tooltiptext">nuevo o renovado</span>
+    </div>
+    <div class="tooltip">
+      <input type="text" name="NroDeCuenta" placeholder="NroDeCuenta">
+      <span class="tooltiptext">Cedula con mas de 6 digitos</span>
+    </div>
+    <div class="tooltip">
+      <input type="number" name="monto" placeholder="Monto">
+      <span class="tooltiptext">Monto minimo de 500.000$</span>
+    </div>
+    <button class="button-menu" type="submit">Agregar</button>
+    <button class="button-menu" type="button" id="btn_limpiar">Eliminar</button>
+  </form>
+  <div id="muestra"></div>
+</div>
+
+
+<script src="/scripts/menu.js"></script>

@@ -1,0 +1,318 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.navbar {
+  background-color: #333;
+  padding: 0.5rem 1rem;
+  font-family: Arial, sans-serif;
+}
+
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; /* Para que los elementos bajen en pantallas pequeñas */
+}
+
+.navbar li {
+  margin: 0 1rem;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  padding: 0.5rem 0.75rem;
+  display: block;
+  transition: background-color 0.3s, color 0.3s;
+  border-radius: 4px;
+}
+
+.navbar a:hover,
+.navbar a:focus {
+  background-color: #555;
+  color: #ffd700;
+}
+
+/* Responsive: para pantallas pequeñas */
+@media (max-width: 600px) {
+  .navbar ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .navbar li {
+    margin: 0.5rem 0;
+    width: 100%;
+    text-align: center;
+  }
+  
+  .navbar a {
+    padding: 0.75rem;
+  }
+}
+
+.user-card {
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin: 12px 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.user-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.user-card p {
+  margin: 6px 0;
+  font-size: 15px;
+  color: #333;
+}
+
+.user-card strong {
+  color: #444;
+  font-weight: 600;
+}
+
+.user-card .monto {
+  font-weight: bold;
+  color: #008000; /* verde para resaltar */
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin-top: 12px;
+}
+
+
+/* estilos.css */
+
+/* Estilo general del formulario */
+#destroy-form {
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    border: 2px solid #444;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilo del input */
+#destroy-form input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+/* Estilo del botón */
+#destroy-form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #ff0000;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#destroy-form button:hover {
+    background-color: #c40404;
+}
+
+
+/* update  */
+
+#update_form {
+    width: 350px;
+    margin: 80px auto;
+    padding: 25px;
+    border: 2px solid #444;
+    border-radius: 10px;
+    background-color: #f1f1f1;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Estilos para todos los inputs */
+#update_form input[type="text"],
+#update_form input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 14px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+#update_form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#update_form button:hover {
+    background-color: #218838;
+}
+
+
+/* crear */
+
+.div_one {
+    width: 400px;
+    margin: 80px auto;
+    padding: 30px;
+    background-color: #f4f4f4;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+#form_cliente {
+    display: flex;
+    flex-direction: column;
+}
+
+#form_cliente input[type="text"],
+#form_cliente input[type="number"] {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    font-size: 15px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.button-menu {
+    padding: 10px;
+    margin-top: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button-menu:hover {
+    background-color: #0056b3;
+}
+
+
+#btn_limpiar {
+    background-color: #dc3545;
+}
+
+#btn_limpiar:hover {
+    background-color: #a71d2a;
+}
+
+
+.tooltip {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+
+.tooltip .tooltiptext {
+    visibility: hidden;
+    width: max-content;
+    background-color: #333;
+    color: #fff;
+    text-align: left;
+    padding: 6px 10px;
+    border-radius: 6px;
+    position: absolute;
+    z-index: 1;
+    bottom: 110%; /* arriba del input */
+    left: 0;
+    opacity: 0;
+    transition: opacity 0.3s;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.tooltip:hover .tooltiptext {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* estilos.css */
+
+/* Contenedor del buscador */
+.find-body {
+    width: 400px;
+    margin: 60px auto;
+    padding: 20px;
+    background-color: #fefefe;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Formulario en bloque */
+#find-id {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Input y Select */
+#find-id input[type="text"],
+#find-id select {
+    padding: 10px;
+    font-size: 15px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+/* Botón de búsqueda */
+.button-search {
+    padding: 10px;
+    background-color: #17a2b8;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button-search:hover {
+    background-color: #117a8b;
+}
+
+/* Resultado del ID (puede personalizarse más si querés) */
+#data_id {
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
